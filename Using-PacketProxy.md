@@ -68,18 +68,18 @@ $ nc -k -l 8888
 
 Register this server in the `Servers` setting under the PacketProxy `Options` tab.
 
-<img src="https://user-images.githubusercontent.com/1781263/65937507-07786b80-e45b-11e9-8bf9-6b40014a407f.png" width="80%">
+<img src="https://user-images.githubusercontent.com/1781263/67744360-9da4af00-fa64-11e9-9961-ca3249bc565e.png" width="80%">
 
 `Sample`, which was designated as the `Encode Module`, is simply a sample that does not do any processing.
 Register a port in the `Listen Ports` setting under the PacketProxy `Options` tab.
 
-<img src="https://user-images.githubusercontent.com/1781263/65937529-1a8b3b80-e45b-11e9-858d-e5b0cf1b32ba.png" width="80%">
+<img src="https://user-images.githubusercontent.com/1781263/67744444-e2c8e100-fa64-11e9-9a29-c59dfbc89019.png" width="80%">
 
 By using `FORWARDER` as the `Type`, packets that arrive at the 7777 port can be forwarded to the forwarding server (localhost 8888 port) without any extra work.
 
 The final `Options` settings looks like this.
 
-<img src="https://user-images.githubusercontent.com/1781263/65937560-3b539100-e45b-11e9-884c-3bb7fd7703fd.png" width="100%">
+<img src="https://user-images.githubusercontent.com/1781263/67744511-0f7cf880-fa65-11e9-9db2-56e66b989c45.png" width="100%">
 
 Once everything is ready, access the localhost 7777 on telnet and type `hello`.
 ```sh
