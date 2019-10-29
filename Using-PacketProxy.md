@@ -46,7 +46,7 @@ First, we need to add the PacketProxy CA certificate to the trusted root CA list
 
 1. Export the PacketProxy CA certificate. This is at the bottom of the PacketProxy `Options` tab.
     <img src="https://user-images.githubusercontent.com/1781263/67744199-3424a080-fa64-11e9-99c5-8222edcc4a14.png" width="100%">
-2. Install the exported PacketProxy CA certificate in the CA certificate list managed by the OS.
+2. Install the exported PacketProxy CA certificate in the trusted root CA list managed by the OS.
 
 Once the CA certificate has been installed, set up `Listen Ports` in the `Options` tab, just as for HTTP Communication.
 
