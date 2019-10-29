@@ -179,9 +179,9 @@ public class EncodeSample extends Encoder {
 
 ## Encode Module Code 3
 
-When developing encode modules in an HTTP protocol base, if you inherit the Encoder class then you will need to pass the input binary data for each method argument as HTTP data, which is annoying. 
+When developing encode modules in an HTTP protocol base, if you inherit the Encoder class then you will need to parse the input binary data as HTTP data, which is annoying. 
 
-For convenience, we have created an EncodeHTTPBase class that passes input binary data as HTTP data and then passes as an argument. By inheriting the EncodeHTTPBase class, it is a lot easier to develop an encode module with an HTTP base.
+For convenience, we have created an EncodeHTTPBase class that parses input binary data as HTTP data and then passes as an argument. By inheriting the EncodeHTTPBase class, it is a lot easier to develop an encode module with an HTTP base.
 
 ```java
 public class EncodeSampleHTTP extends EncodeHTTPBase
