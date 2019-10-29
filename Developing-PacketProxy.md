@@ -141,7 +141,7 @@ There are two other methods that need to be defined, in addition to the four des
 
 One is the method called `String getName()`, which defines the encode module name. This name is shown as the label to select this encode module when using the PacketProxy settings screen. 
 
-The second is `int checkDelimiter(byte[] input_data)`. This method returns the byte where the packet break is located for input binary stream. It is called every time binary data arrived.
+The second is `int checkDelimiter(byte[] input_data)`. This method returns the byte where the packet break is located. It is called every time binary data arrived.
 
 The `checkDelimiter` method is used when packets are cut out from continually arriving binary data. If binary data only for cutting out a packet has not arrived yet, make sure it returns -1. 
 
