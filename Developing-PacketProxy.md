@@ -218,7 +218,7 @@ There are two ways to start implementation.
 
 - First method: Clone PacketProxy and directly implement the encode module into the PacketProxy source code tree.
 - Second method: Clone PacketProxyPlugin (project for developing encode modules) and develop encode module.
-  - When you build `PacketProxyPlugin-VERSION-all.jar` will be output, and put into `$HOME/.packetproxy/plugins/`. This enabled it to be automatically loaded when PacketProxy launches. For more details, see the Read Me section of the PacketProxyPlugin repository.
+  - When you build `PacketProxyPlugin-VERSION-all.jar` will be output, and put into `$HOME/.packetproxy/plugins/`. This enabled it to be automatically loaded when PacketProxy launches. For more details, see the README.md of the PacketProxyPlugin repository.
 
 # Generate Release Files
 If you updated PacketProxy itself, you can generate new release files (including the installer) from the command line. Generating Mac release files requires a key for the signature and a notary account and password. Make sure to do the setup for build.gradle before generating the release file. 
