@@ -59,7 +59,7 @@ You should be able to see HTTPS communication in PacketProxy.
 
 # TCP Binary Communication
 
-PacketProxy can be used for Telnet communication.
+PacketProxy can be used to see TCP binary communication like Telnet.
 
 Set up the local host 8888 port as a simple Telnet server.
 ```sh
