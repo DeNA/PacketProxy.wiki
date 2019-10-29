@@ -14,7 +14,7 @@
    * [Generate Release Files](#Generate-Release-Files)
 
 # Set up Development Environment
-First, install JDK 8 and Python 3.
+First, install `JDK 8` and `Python 3`.
 
 Next, clone the PacketProxy source code from GitHub.
 ```sh
@@ -49,18 +49,18 @@ More detailed instructions for each method follow.
 3. **Load cloned project**
     - In the project selection dialogue, load the cloned PacketProxy.
 4. **Build and implement PacketProxy**
-    - From the Gradle Tasks tab, select PacketProxy -> application -> run.
+    - From the `Gradle Tasks` tab, select `PacketProxy` -> `application` -> `run`.
 
-*If you would prefer to develop as an Eclipse project rather than a Gradle project, run ./graldew eclipse and then import as an Eclipse project. 
+*If you would prefer to develop as an Eclipse project rather than a Gradle project, `run ./graldew eclipse` and then import as an Eclipse project. 
 
 ## Build and run using IntelliJ IDEA
 
 1. **Load project**
-    - After launching IntelliJ IDEA, select import Project, and load cloned PacketProxy project.
+    - After launching IntelliJ IDEA, select `import Project`, and load cloned PacketProxy project.
 2. **Select Gradle project**
-    - In the import project dialogue, select Import project from external model -> Gradle.
+    - In the import project dialogue, select `Import project from external model` -> `Gradle`.
 2. **Build and run PacketProxy**。
-    - From the project tree, right click on src/main/java/core/packetproxy/PacketProxy.java and select Run PacketProxy.main(). 
+    - From the project tree, right click on `src/main/java/core/packetproxy/PacketProxy.java` and select `Run PacketProxy.main()`. 
 
 # Develop Encode Module
 ## What is an Encode Module?
@@ -77,7 +77,7 @@ Encode modules are a class that runs the four processes labelled decode and enco
 
 ![How to work encode module](https://user-images.githubusercontent.com/1781263/67745830-8ff12880-fa68-11e9-82db-d9a2a8013cb4.png)
 
-*The Display Screen and User Rewrite processes are not encode module processes, but they are included to make it easier to understand the encode module processes.
+*The `Display Screen` and `User Rewrite` processes are not encode module processes, but they are included to make it easier to understand the encode module processes.
 
 ## Encode Module Code 1
 
@@ -139,11 +139,11 @@ public class EncodeSampleUpperCase extends Encoder {
 
 There are two other methods that need to be defined, in addition to the four described above. 
 
-One is the method called String getName(), which defines the encode module name. This name is shown as the label to select this encode module when using the PacketProxy settings screen. 
+One is the method called `String getName()`, which defines the encode module name. This name is shown as the label to select this encode module when using the PacketProxy settings screen. 
 
-The second is int checkDelimiter(byte[] input_data). This method returns the byte where the packet break is located for input binary stream. It is called every time binary data arrived.
+The second is `int checkDelimiter(byte[] input_data)`. This method returns the byte where the packet break is located for input binary stream. It is called every time binary data arrived.
 
-The checkDelimiter method is used when packets are cut out from continually arriving binary data. If binary data only for cutting out a packet has not arrived yet, make sure it returns -1. 
+The `checkDelimiter` method is used when packets are cut out from continually arriving binary data. If binary data only for cutting out a packet has not arrived yet, make sure it returns -1. 
 
 This is an example of a complete encode module. 
 
@@ -226,7 +226,7 @@ If you updated PacketProxy itself, you can generate new release files (including
 $ ./gradlew release
 ```
 
-The following release files will be generated in [Project Build]/build/distributions.
+The following release files will be generated in `[Project Build]/build/distributions`.
 
 - Windows x86
   - `win32/PacketProxy-[Version]-Installer-Win32.exe`
