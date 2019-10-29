@@ -7,7 +7,7 @@
    * [Fowarding](#Fowarding)
       * [Simple Forwarding](#Simple-Forwarding)
       * [Forwarding Using Resender](#Forwarding-Using-Resender)
-   * [Get Diff](#Get Diff)
+   * [Get Diff](#Get-Diff)
    * [Forwarding with DNS Overwrite](#Forwarding-with-DNS-Overwrite)
       * [What is DNS Overwrite?](#What-is-DNS-Overwrite?)
       * [Using DNS Overwrite](#Using-DNS-Overwrite)
