@@ -51,7 +51,7 @@ More detailed instructions for each method follow.
 4. **Build and implement PacketProxy**
     - From the `Gradle Tasks` tab, select `PacketProxy` -> `application` -> `run`.
 
-*If you would prefer to develop as an Eclipse project rather than a Gradle project, `run ./graldew eclipse` and then import as an Eclipse project. 
+*If you would prefer to develop as an Eclipse project rather than a Gradle project, run `./graldew eclipse` and then import as an Eclipse project. 
 
 ## Build and run using IntelliJ IDEA
 
