@@ -20,7 +20,7 @@ The following dialogue box will appear.
 
 <img src="https://user-images.githubusercontent.com/1781263/65937275-5bcf1b80-e45a-11e9-9a69-fa771e4f6b87.png" width="80%">
 
-Select No to clear all previous packet data and launch in an initialized state, and select Yes to keep previous packet data and launch. (Even if you decide to keep previous packet data, you can clear it later through the right click menu)
+Select `No` to clear all previous packet data and launch in an initialized state, and select `Yes` to keep previous packet data and launch. (Even if you decide to keep previous packet data, you can clear it later through the right click menu)
 
 PacketProxy will launch.
 
