@@ -1,16 +1,16 @@
 
    * [Launch](#Launch)
-   * [HTTP Communication](#HTTP Communication)
-   * [HTTPS Communication](#HTTPS Communication)
-   * [TCP Binary Communication](#TCP Binary Communication)
+   * [HTTP Communication](#HTTP-Communication)
+   * [HTTPS Communication](#HTTPS-Communication)
+   * [TCP Binary Communication](#TCP-Binary-Communication)
    * [Filtering](#Filtering)
    * [Fowarding](#Fowarding)
-      * [Simple Forwarding](#Simple Forwarding)
-      * [Forwarding Using Resender](#Forwarding Using Resender)
+      * [Simple Forwarding](#Simple-Forwarding)
+      * [Forwarding Using Resender](#Forwarding-Using-Resender)
    * [Get Diff](#Get Diff)
-   * [Forwarding with DNS Overwrite](#Forwarding with DNS Overwrite)
-      * [What is DNS Overwrite?](#What is DNS Overwrite?)
-      * [Using DNS Overwrite](#Using DNS Overwrite)
+   * [Forwarding with DNS Overwrite](#Forwarding-with-DNS-Overwrite)
+      * [What is DNS Overwrite?](#What-is-DNS-Overwrite?)
+      * [Using DNS Overwrite](#Using-DNS-Overwrite)
 
 # Launch
 
