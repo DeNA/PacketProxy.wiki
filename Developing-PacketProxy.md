@@ -155,7 +155,7 @@ public class EncodeSample extends Encoder {
 	}
 	@Override
 	public int checkDelimiter(byte[] input_data) throws Exception {
-		// 到着したデータの塊をそのままパケットとして扱う
+		// we handles arrived data as a packet
 		return input_data.length; 
 	}
 	@Override
@@ -221,7 +221,7 @@ There are two ways to start implementation.
   - When you build `PacketProxyPlugin-VERSION-all.jar` will be output, and put into `$HOME/.packetproxy/plugins/`. This enabled it to be automatically loaded when PacketProxy launches. For more details, see the README.md of the PacketProxyPlugin repository.
 
 # Generate Release Files
-If you updated PacketProxy itself, you can generate new release files (including the installer) from the command line. Generating Mac release files requires a key for the signature and a notary account and password. Make sure to do the setup for build.gradle before generating the release file. 
+If you updated PacketProxy itself, you can generate new release files (including the installer) from the command line. Generating Mac release files requires a key for the signature and a notary account and password. Make sure to setup them in  the `build.gradle` before generating the release file. 
 ```sh
 $ ./gradlew release
 ```
