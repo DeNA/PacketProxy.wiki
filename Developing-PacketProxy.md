@@ -155,7 +155,7 @@ public class EncodeSample extends Encoder {
 	}
 	@Override
 	public int checkDelimiter(byte[] input_data) throws Exception {
-		// we handles arrived data as a packet
+		// we handle arrived data as a packet
 		return input_data.length; 
 	}
 	@Override
@@ -193,7 +193,7 @@ public class EncodeSampleHTTP extends EncodeHTTPBase
 	@Override
 	protected Http decodeClientRequestHttp(Http inputHttp) throws Exception {
 		byte[] body = inputHttp.getBody();
-		// ... body data operation is here ...
+		// ... operate body data ...
 		inputHttp.setBody(body);
 		return inputHttp;
 	}
