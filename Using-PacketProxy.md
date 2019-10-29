@@ -4,7 +4,7 @@
    * [HTTPS Communication](#HTTPS-Communication)
    * [TCP Binary Communication](#TCP-Binary-Communication)
    * [Filtering](#Filtering)
-   * [Fowarding](#Fowarding)
+   * [Forwarding](#Forwarding)
       * [Simple Forwarding](#Simple-Forwarding)
       * [Forwarding Using Resender](#Forwarding-Using-Resender)
    * [Get Diff](#Get-Diff)
@@ -130,7 +130,7 @@ The following can be used for full text search.
 full_text
 ```
 
-# Fowarding
+# Forwarding
 ## Simple Forwarding
 
 You can forward packets by selecting the packet you want to forward from the history screen, and clicking `send` on the bottom of the page. Alternatively, you can select `send` from the right click menu.
