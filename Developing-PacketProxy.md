@@ -226,7 +226,7 @@ If you updated PacketProxy itself, you can generate new release files (including
 $ ./gradlew release
 ```
 
-The following release files will be generated in `[Project Build]/build/distributions`.
+The following release files will be generated in `[Project Root]/build/distributions`.
 
 - Windows x86
   - `win32/PacketProxy-[Version]-Installer-Win32.exe`
