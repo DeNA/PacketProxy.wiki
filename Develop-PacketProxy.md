@@ -75,7 +75,7 @@ Developing an encode module will enable you to automatically decrypt, decode, an
 
 Encode modules are a class that runs the four processes labelled decode and encode in the chart below.
 
-![エンコードモジュール概略図](https://user-images.githubusercontent.com/1781263/65938027-c1bca280-e45c-11e9-8c99-2da57be1690f.png)
+![How to work encode module](https://user-images.githubusercontent.com/1781263/67745830-8ff12880-fa68-11e9-82db-d9a2a8013cb4.png)
 
 *The Display Screen and User Rewrite processes are not encode module processes, but they are included to make it easier to understand the encode module processes.
 
