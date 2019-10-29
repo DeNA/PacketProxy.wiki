@@ -42,7 +42,7 @@ You should be able to see HTTP communication in PacketProxy.
 
 
 # HTTPS Communication
-First, we need to add the PacketProxy CA certificate to the trusted certificate list managed by the OS through the following steps.
+First, we need to add the PacketProxy CA certificate to the trusted root CA list managed by the OS through the following steps.
 
 1. Export the PacketProxy CA certificate. This is at the bottom of the PacketProxy `Options` tab.
     <img src="https://user-images.githubusercontent.com/1781263/67744199-3424a080-fa64-11e9-99c5-8222edcc4a14.png" width="100%">
