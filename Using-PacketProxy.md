@@ -170,18 +170,18 @@ Let’s use the DNS overwrite function in our communication with https://example
 
 1. Set up `example.com server` in `Server` under the `Options` tab
     - Make sure to check `Include DNS spoofing`
-    <img src="https://user-images.githubusercontent.com/1781263/65937777-db111f00-e45b-11e9-8d42-0d240276a466.png" width="80%">
+    <img src="https://user-images.githubusercontent.com/1781263/67744602-5a970b80-fa65-11e9-9a11-dee9132fd06d.png" width="80%">
 
 2. Set up a Listen Port in `Listen Ports` under the `Options` tab
     - By designating SSL_TRANSPARENCY_PROXY under Type, you can get the SNI field of the SSL packets that arrive at the 443 port from the server and forward the packets. 
-    <img src="https://user-images.githubusercontent.com/1781263/65937801-ef551c00-e45b-11e9-9ae8-020dfffcfc57.png" width="80%">
+    <img src="https://user-images.githubusercontent.com/1781263/67744674-887c5000-fa65-11e9-8463-2a79eb4c9ad0.png" width="80%">
 
 3. Launch DNS server
     - Check `Launch private DNS server`
-    <img src="https://user-images.githubusercontent.com/1781263/65937825-0136bf00-e45c-11e9-80ba-41c6c56cbc88.png" width="100%">
+    <img src="https://user-images.githubusercontent.com/1781263/67744780-c37e8380-fa65-11e9-93b1-c8484031dd86.png" width="100%">
 
 3. Final settings look like this
-    <img src="https://user-images.githubusercontent.com/1781263/65937850-16abe900-e45c-11e9-92ab-27cb12b044c5.png" width="100%">
+    <img src="https://user-images.githubusercontent.com/1781263/67744809-e315ac00-fa65-11e9-8662-bf2e9a6eb6a6.png" width="100%">
 
 4. In the smartphone network settings, designate the PC operating PacketProxy as the DNS server
     - To avoid accidental proxy communication, make sure that Proxy is set to “None.”
