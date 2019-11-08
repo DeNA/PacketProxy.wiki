@@ -14,7 +14,7 @@
    * [Generate Release Files](#Generate-Release-Files)
 
 # Set up Development Environment
-First, install `JDK 8` and `Python 3`.
+First, install `Java11`.
 
 Next, clone the PacketProxy source code from GitHub.
 ```sh
