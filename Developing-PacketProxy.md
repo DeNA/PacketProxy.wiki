@@ -228,9 +228,7 @@ $ ./gradlew release
 
 The following release files will be generated in `[Project Root]/build/distributions`.
 
-- Windows x86
-  - `win32/PacketProxy-[Version]-Installer-Win32.exe`
-- Windows x86_64
+- Windows 64bit
   - `win64/PacketProxy-[Version]-Installer-Win64.exe`
 - MacOS
-  - `mac/bundles/PacketProxy-[Version]-Installer-Mac-Signed.dmg`
+  - `mac/PacketProxy-[Version]-Installer-Mac-Signed.dmg`
