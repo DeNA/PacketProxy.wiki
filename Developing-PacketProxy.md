@@ -14,7 +14,7 @@
    * [Generate Release Files](#Generate-Release-Files)
 
 # Set up Development Environment
-First, install `Java11`.
+First, install `Java11 (11.0.5+)`.
 
 Next, clone the PacketProxy source code from GitHub.
 ```sh
