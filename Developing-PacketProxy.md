@@ -201,6 +201,11 @@ For convenience, we have created an EncodeHTTPBase class that parses input binar
 ```java
 public class EncodeSampleHTTP extends EncodeHTTPBase
 {
+	public EncodeSampleHTTP() {
+	}
+	public EncodeSampleHTTP(String ALPN) throws Exception {
+		super(ALPN);
+	}
 	@Override
 	public String getName() {
 		return "SampleHTTP";
