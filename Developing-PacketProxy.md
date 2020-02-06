@@ -85,6 +85,11 @@ See the follow example for the simplest encode module code (There are other meth
 
 ```java
 public class EncodeSample extends Encoder {
+	public EncodeSample() {
+	}
+	public EncodeSample(String ALPN) throws Exception {
+		super(ALPN);
+	}
 	@Override
 	public byte[] decodeClientRequest(byte[] input_data) throws Exception {
 		return input_data;
@@ -116,6 +121,11 @@ Using this encode module allows you to handle packet data in PacketProxy in uppe
 
 ```java
 public class EncodeSampleUpperCase extends Encoder {
+	public EncodeSampleUpperCase() {
+	}
+	public EncodeSampleUpperCase(String ALPN) throws Exception {
+		super(ALPN);
+	}
 	@Override
 	public byte[] decodeClientRequest(byte[] input_data) throws Exception {
 		return new String(input_data).toUpperCase().getBytes();
@@ -149,6 +159,11 @@ This is an example of a complete encode module.
 
 ```java
 public class EncodeSample extends Encoder {
+	public EncodeSample() {
+	}
+	public EncodeSample(String ALPN) throws Exception {
+		super(ALPN);
+	}
 	@Override
 	public String getName() {
 		return "Sample";
