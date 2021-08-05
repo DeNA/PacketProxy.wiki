@@ -37,7 +37,7 @@ More detailed instructions for each method follow.
     ```
 2. Run PacketProxy. 
     ```sh
-    $ java -jar ./build/libs/PacketProxy.jar
+    $ ./gradlew run
     ```
 
 ## Build and run using Eclipse
