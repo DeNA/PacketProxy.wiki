@@ -192,6 +192,6 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
   - `SSL_TRANSPARENT_PROXY`を利用する場合は、`転送先サーバ`を指定する必要がありません。
 - 変更しても問題なくMITMできることが確認できると思います。
 - `SSL_TRANSPARENT_PROXY`を使うことで、転送先サーバを指定しなくても、SSLハンドシェイク時に交換されれるClientHelloメッセージ中のSNIフィールドに含まれているホスト名を参照して、自動的にPacketProxyが転送先を識別してくれるようになります。
-- 別サーバへの複数の通信がPacketProxyの同じListenポートに到着するような場合は、`SSL_TRANSPARENT_PROXY`が便利です。
+- 別サーバへの複数の通信がPacketProxyの同じListenポートに到着するような場合は、`SSL_FORWARDER`よりも`SSL_TRANSPARENT_PROXY`が便利です。
 
 <img src="https://user-images.githubusercontent.com/1781263/189868469-4de13104-9454-4ccc-9d57-3e1f4f691492.png" width="80%" />
