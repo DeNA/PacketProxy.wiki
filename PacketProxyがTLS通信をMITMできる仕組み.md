@@ -64,5 +64,6 @@ PacketProxyは、下図のようにクライアント側とサーバ側で異な
 
 あらかじめPacketProxyのCA証明書をOSのトラストストアに追加しておくことで、PacketProxyがChromeの通信をMITMできるようになることが分かると思います。
 
-各OSのトラストストアにPacketProxyのCA証明書を登録する方法については [PacketProxyのCA証明書のインストール方法]() を確認してください。
+各OSのトラストストアにPacketProxyのCA証明書を登録する方法については[PacketProxyのCA証明書の各OSへのインストール方法](https://github.com/DeNA/PacketProxy/wiki/PacketProxyのCA証明書の各OSへのインストール方法)
+を確認してください。
 
