@@ -30,7 +30,7 @@ github.comで公開されている[gRPC](https://github.com/grpc/grpc)のexample
 5. HelloworldクライアントをAndroidにインストールし、サーバにアクセスして動作確認します
     - grpc.funacs.com:50051にメッセージ`test`を送信し、`Hello test`を受信できれば問題なく動作しています
 
-<img src="https://user-images.githubusercontent.com/1781263/189933277-96b8a009-0fc1-4d75-bc76-7415d99bc48c.png" width="３0%" />
+<img src="https://user-images.githubusercontent.com/1781263/189933277-96b8a009-0fc1-4d75-bc76-7415d99bc48c.png" width="20%" />
 
 
 ## PacketProxyでgRPC通信をMITMする
