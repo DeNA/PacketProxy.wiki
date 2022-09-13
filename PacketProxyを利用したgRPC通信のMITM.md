@@ -109,7 +109,7 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 <img src="https://user-images.githubusercontent.com/1781263/189868300-61aa9b60-8384-48cf-9e54-6aa8497c73c7.png" width="30%" />
 
 
-# PacketProxyでSSL上のgRPC通信をMITMする
+## PacketProxyでSSL上のgRPC通信をMITMする
 
 前章のgRPC通信は、SSLを利用していないgRPC通信でしたが、本章ではSSL上のgRPC通信もMITMしてみます。gRPC利用シーンとしては、SSL上でgRPCを利用することの方が一般的です。
 
