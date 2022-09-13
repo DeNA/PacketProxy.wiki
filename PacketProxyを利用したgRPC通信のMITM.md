@@ -166,7 +166,7 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 #### 5. HelloworldクライアントにPacketProxyのサーバ証明書を信頼させる
 
 - サーバ証明書の信頼性は、署名に利用したCAの証明書が信頼されたものかどうかで決定されます。
-- PacketProxyのサーバ証明書は、PacketProxyのCA証明書で署名されているのですが、PacketProxyのCA証明書はAndroidのトラストストア(信頼されたCA証明書のデータベース）に保存されていないので、サーバ証明書はエラー（＝信頼できない）になってしまうのです。
+- PacketProxyのサーバ証明書は、PacketProxyのCA証明書で署名されているのですが、PacketProxyのCA証明書はAndroidのトラストストア(信頼されたCA証明書のデータベース）に保存されていないので、サーバ証明書は信頼できないものと判断されてしまいます。
 - 詳しい解説については[PacketProxyがSSL-TLS通信をMITMできる仕組み](https://github.com/DeNA/PacketProxy/wiki/PacketProxyがSSL-TLS通信をMITMできる仕組み)をご確認ください。
 - 結論として、下記の4つの方法の内、いずれかの方法を使えば、クライアントにPacketProxyのサーバ証明書を信頼させることができます。
   1. PacketProxyのCA証明書を、Android端末のシステムのトラストストアに追加する
