@@ -44,7 +44,7 @@ github.comで公開されている[gRPC](https://github.com/grpc/grpc)のexample
   - `サーバポート`: `50051`
   - `SSL/TLSを利用`: `なし`
   - `Encodeモジュール`: `gRPC`
-    - gRPCパケットをPacketProxy上で綺麗にフォーマットして表示するためです。
+    - バイナリデータをgRPCパケットと解釈するために`gRPC`を指定します。
   - `DNS偽装`: `なし`
   - `Upstream Http Proxy`: `なし`
 
