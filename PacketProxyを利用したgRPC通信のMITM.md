@@ -5,7 +5,7 @@
 
 本ドキュメントでは、PacketProxyを利用して、gRPC通信をMITMする方法について解説します。
 
-github.comで公開されている[gRPC](https://github.com/grpc)のexamplesに含まれるHelloworldプログラムのクライアント-サーバ間のgRPC通信を、実際にPacketProxyでMITMしていきます。
+github.comで公開されている[gRPC](https://github.com/grpc/grpc)のexamplesに含まれるHelloworldプログラムのクライアント-サーバ間のgRPC通信を、実際にPacketProxyでMITMしていきます。
 
 
 ## 準備
@@ -16,7 +16,7 @@ github.comで公開されている[gRPC](https://github.com/grpc)のexamplesに�
 2. Android端末を用意しWifiに接続します
     - IPアドレスは 192.168.11.20 とします
 
-3. [gRPC公式のチュートリアル](https://grpc.io/docs/languages/cpp/quickstart/)を参考にして、[gRPC](https://github.com/grpc)のHelloworldプログラムをビルドします
+3. [gRPC公式のチュートリアル](https://grpc.io/docs/languages/cpp/quickstart/)を参考にして、[gRPC](https://github.com/grpc/grpc)のHelloworldプログラムをビルドします
     - Helloworldサーバ
       - grpc/examples/cpp/helloworld/greeter_server
     - Helloworldクライアント（Androidアプリ）
