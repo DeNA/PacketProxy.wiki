@@ -7,7 +7,7 @@ PacketProxyがSSL/TLS通信をMITM（閲覧・改ざん・再送）する仕組�
 
 PacketProxyは、下図のようにクライアント-サーバ間のTLS通信を傍受し、暗号データを解読しているわけではありません。
 
-<img src="https://user-images.githubusercontent.com/1781263/189863783-ca2f5cb6-6f32-4315-9b0f-a49771b0b782.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189863783-ca2f5cb6-6f32-4315-9b0f-a49771b0b782.png" width="80%" />
 
 ちなみにWiresharkはこの手法を利用しています。
 
@@ -16,7 +16,7 @@ PacketProxyは、下図のようにクライアント-サーバ間のTLS通信�
 
 PacketProxyは、下図のようにクライアント側とサーバ側で異なる2つのTLS通信を実行することでMITMしています。
 
-<img src="https://user-images.githubusercontent.com/1781263/189863820-86abd622-cd46-4e5f-bec6-35e8d221a69b.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189863820-86abd622-cd46-4e5f-bec6-35e8d221a69b.png" width="80%" />
 
 ただし、このままMITMしようとすると、クライアント側のTLS通信はTLSエラーで失敗します。
 
@@ -43,7 +43,7 @@ PacketProxyは、下図のようにクライアント側とサーバ側で異な
 
 例として、Chromeブラウザで https://example.com/ へMITMをせずに通常アクセスした場合のサーバ証明書と署名に利用されているCA証明書を見てみます。
 
-<img src="https://user-images.githubusercontent.com/1781263/189863862-be2e7377-267e-4722-85c1-576363720957.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189863862-be2e7377-267e-4722-85c1-576363720957.png" width="80%" />
 
 上図の赤矢印の通り、サーバ証明書の`証明書のサブジェクトの代替名`（SAN: Subject Alternative Name）に、サーバ名として`example.com`が含まれていることが分かります。
 
@@ -51,7 +51,7 @@ PacketProxyは、下図のようにクライアント側とサーバ側で異な
 
 ちなみに`DegiCert Global Root CA`は、下図のようにOSのトラストストアに登録されているCA証明書です。つまり、信頼されたCA証明書から署名されたサーバ証明書ということになります。
 
-<img src="https://user-images.githubusercontent.com/1781263/189863886-9bfff7eb-bc28-4675-84fa-a42b9b03c850.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189863886-9bfff7eb-bc28-4675-84fa-a42b9b03c850.png" width="80%" />
 　
 
 ## MITMのためにPacketProxyはクライアントを騙す
@@ -60,7 +60,7 @@ PacketProxyは、下図のようにクライアント側とサーバ側で異な
 
 すると、PacketProxyから、PacketProxyのCA証明書によって署名され、サーバ名として`example.com`を含むサーバ証明書が送られてきました。
 
-<img src="https://user-images.githubusercontent.com/1781263/189863907-bb6b75c0-4514-4b38-90d6-de74d47fb25c.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189863907-bb6b75c0-4514-4b38-90d6-de74d47fb25c.png" width="80%" />
 
 あらかじめPacketProxyのCA証明書をOSのトラストストアに追加しておくことで、PacketProxyがChromeの通信をMITMできることが分かると思います。
 
