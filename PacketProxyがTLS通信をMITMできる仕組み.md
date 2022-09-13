@@ -9,7 +9,7 @@ PacketProxyは、下図のようにクライアント-サーバ間のTLS通信�
 
 <img src="https://user-images.githubusercontent.com/1781263/189863783-ca2f5cb6-6f32-4315-9b0f-a49771b0b782.png" width="80%" />
 
-ちなみにWiresharkはこの手法を利用しています。
+ちなみにWiresharkはこの手法を利用しています（ただし、解読をしているわけではなく、ユーザが暗号鍵を設定することで復号しています）。
 
 
 ## ２つのTLS通信を利用
