@@ -163,7 +163,7 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 - これは、PacketProxyから送られてくるサーバ証明書がHelloworldクライアントに信頼されていないのが原因です。
 
 
-#### 5. Helloworldクライアントに PacketProxyのCA証明書 を信頼させる
+#### 5. HelloworldクライアントにPacketProxyのサーバ証明書を信頼させる
 
 - PacketProxyから送られてくるサーバ証明書の信頼性は、署名されている上位CAの証明書が信頼されているものかどうかで決定されます。サーバ証明書は、PacketProxyのCA証明書で署名されているのですが、PacketProxyのCA証明書はAndroidのトラストストア(信頼されたCA証明書のデータベース）に保存されていないので、サーバ証明書はエラー（＝信頼できない）になってしまうのです。
 - 詳しい解説については[PacketProxyがSSL-TLS通信をMITMできる仕組み](https://github.com/DeNA/PacketProxy/wiki/PacketProxyがSSL-TLS通信をMITMできる仕組み)をご確認ください。
