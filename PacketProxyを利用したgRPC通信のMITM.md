@@ -181,7 +181,7 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 
 #### 5. 再度 MITM に挑戦
 
-- PacketProxy CA証明書を信頼させた後、gRPCメッセージを送ると、無事にMITMできるようになりました。
+- TLSエラー対策をした後、再度gRPCメッセージを送ると、無事にMITMできるようになりました。
 
 <img src="https://user-images.githubusercontent.com/1781263/189868434-696cf750-b15a-4b78-b009-205c6fd3b9a7.png" width="20%" />
 <img src="https://user-images.githubusercontent.com/1781263/189868455-c04b5903-3574-4b39-8070-685e75b85095.png" width="50%" />
