@@ -33,7 +33,7 @@ github.comで公開されている[gRPC](https://github.com/grpc/grpc)のexample
 <img src="https://user-images.githubusercontent.com/1781263/189867981-180c5a5b-acdf-49f0-add6-609cea77da9a.png" width="30%" />
 
 
-# PacketProxyでgRPC通信をMITMする
+## PacketProxyでgRPC通信をMITMする
 
 それでは、Helloworldプログラムのクライアント-サーバ間のgRPC通信をMITMしていきます。
 
