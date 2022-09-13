@@ -165,14 +165,15 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 
 #### 5. HelloworldクライアントにPacketProxyのサーバ証明書を信頼させる
 
-- PacketProxyから送られてくるサーバ証明書の信頼性は、署名されている上位CAの証明書が信頼されているものかどうかで決定されます。サーバ証明書は、PacketProxyのCA証明書で署名されているのですが、PacketProxyのCA証明書はAndroidのトラストストア(信頼されたCA証明書のデータベース）に保存されていないので、サーバ証明書はエラー（＝信頼できない）になってしまうのです。
+- サーバ証明書の信頼性は、署名に利用したCAの証明書が信頼されたものかどうかで決定されます。
+- PacketProxyのサーバ証明書は、PacketProxyのCA証明書で署名されているのですが、PacketProxyのCA証明書はAndroidのトラストストア(信頼されたCA証明書のデータベース）に保存されていないので、サーバ証明書はエラー（＝信頼できない）になってしまうのです。
 - 詳しい解説については[PacketProxyがSSL-TLS通信をMITMできる仕組み](https://github.com/DeNA/PacketProxy/wiki/PacketProxyがSSL-TLS通信をMITMできる仕組み)をご確認ください。
 - 結論として、下記の4つの方法の内、いずれかの方法を使えば、クライアントにPacketProxyのサーバ証明書を信頼させることができます。
   1. PacketProxyのCA証明書を、Android端末のシステムのトラストストアに追加する
       - システムのトラストストアは、Read Onlyに設定されているため、改変するにはRoot化端末が必要となりますが、一番確実な方法になります。
   1. PacketProxyのCA証明書を、Android端末のユーザー定義のトラストストアに追加する
       - Androidにはユーザ定義のトラストストアというものが存在し、AndroidアプリがAndroid標準の通信ライブラリを使っている場合には、このトラストストアも参照してもらえます（Root化端末は必要ありません）。
-      - しかし、今回のHelloworldアプリは、独自の通信ライブラリを利用しており、ユーザ定義のトラストストアを参照しないので、この方法は利用できません。
+      - しかし、今回のHelloworldアプリは、独自の通信ライブラリを利用しており、ユーザ定義のトラストストアを参照しないので、この方法ではMITMできませんでした。
   1. Helloworldクライアントのコードを修正して、サーバ証明書のverify関数が機能しないように改ざんします。
       - この修正をしたapkを[ここ](https://grpc-download.funacs.com/helloworld-ssl-no-verify.apk)からダウンロードできます。
   1. Helloworldクライアントのコードを修正して、Androidシステムのトラストストアではなく、PacketProxyのCA証明書が入った独自のトラストストアを参照するようにします。
