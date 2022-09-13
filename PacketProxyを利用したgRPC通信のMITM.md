@@ -10,22 +10,20 @@ github.comで公開されている[gRPC](https://github.com/grpc)のexamplesに�
 
 ## 準備
 
-### gRPCクライアントとgRPCサーバを構築
-
 1. Macを用意しWifiに接続します
     - IPアドレスは 192.168.11.4 とします
 
 2. Android端末を用意しWifiに接続します
     - IPアドレスは 192.168.11.20 とします
 
-3. [gRPC公式のチュートリアル](https://grpc.io/docs/languages/cpp/quickstart/) を参考にして、[gRPC](https://github.com/grpc)のHelloworldプログラムをビルドします
+3. [gRPC公式のチュートリアル](https://grpc.io/docs/languages/cpp/quickstart/)を参考にして、[gRPC](https://github.com/grpc)のHelloworldプログラムをビルドします
     - Helloworldサーバ
       - grpc/examples/cpp/helloworld/greeter_server
     - Helloworldクライアント（Androidアプリ）
       - grpc/examples/android/helloworld
       - ビルド済みアプリは[ここ](https://grpc-download.funacs.com/helloworld.apk)からダウンロードできます。
 
-4. ビルドした Helloworld サーバをデプロイします
+4. ビルドしたHelloworldサーバをデプロイします
     - ホスト名: grpc.funacs.com
     - ポート番号：50051
 
