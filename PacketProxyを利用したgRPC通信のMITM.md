@@ -30,7 +30,7 @@ github.comで公開されている[gRPC](https://github.com/grpc)のexamplesに�
 5. HelloworldクライアントをAndroidにインストールし、サーバにアクセスして動作確認します
     - grpc.funacs.com:50051にメッセージ`test`を送信し、`Hello test`を受信できれば問題なく動作しています
 
-<img src="https://user-images.githubusercontent.com/1781263/189867981-180c5a5b-acdf-49f0-add6-609cea77da9a.png" width="20%" />
+<img src="https://user-images.githubusercontent.com/1781263/189867981-180c5a5b-acdf-49f0-add6-609cea77da9a.png" width="30%" />
 
 
 # PacketProxyでgRPC通信をMITMする
@@ -50,7 +50,7 @@ github.comで公開されている[gRPC](https://github.com/grpc)のexamplesに�
 
 - 最終的なサーバの設定は下記の通りです。
 
-<img src="https://user-images.githubusercontent.com/1781263/189870782-8eabe240-d1e8-4172-89fa-02311026c4d1.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189870782-8eabe240-d1e8-4172-89fa-02311026c4d1.png" width="70%" />
 
 
 #### 2. PacketProxyでListenポートを定義する
@@ -66,7 +66,7 @@ github.comで公開されている[gRPC](https://github.com/grpc)のexamplesに�
 
 - 最終的なListenポートの設定は下記の通りです。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868135-dc006998-7fa0-46f7-8fbc-1bfb14d4b89a.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868135-dc006998-7fa0-46f7-8fbc-1bfb14d4b89a.png" width="70%" />
 
 
 #### 3. HelloworldクライアントでgRPC通信する
@@ -76,11 +76,11 @@ github.comで公開されている[gRPC](https://github.com/grpc)のexamplesに�
   - ポート番号として、Listenポートとして定義した`50051` を指定します。
   - メッセージとして、`test` を指定し送信ボタンをタップします。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868179-85728158-79dd-4679-8018-54d82a7bd12f.png" width="20%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868179-85728158-79dd-4679-8018-54d82a7bd12f.png" width="30%" />
 
 - すると、下記のようにPacketProxyでgRPC通信をMITMすることができました。
 
-<img src="https://user-images.githubusercontent.com/1781263/189872665-72331c2d-3974-4bd0-860a-d3a96ff0d713.gif" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189872665-72331c2d-3974-4bd0-860a-d3a96ff0d713.gif" width="70%" />
 
 
 
@@ -94,19 +94,19 @@ github.comで公開されている[gRPC](https://github.com/grpc)のexamplesに�
 
 DNS偽装にチェックを入れます。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868241-8519910d-cf28-4ac2-8683-f23cf47bf7c5.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868241-8519910d-cf28-4ac2-8683-f23cf47bf7c5.png" width="70%" />
 
 DNSサーバを起動します。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868255-23f3413f-050f-4c0c-8059-3b1cec27c2f3.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868255-23f3413f-050f-4c0c-8059-3b1cec27c2f3.png" width="70%" />
 
 Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定します。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868277-8021b865-8a91-425e-b3d9-946269822b1a.png" width="20%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868277-8021b865-8a91-425e-b3d9-946269822b1a.png" width="30%" />
 
 以上でDNS偽装の設定は完了です。Androidクライアントで送信先を`grpc.funacs.com`にしたまま、PacketProxyでMITMできます。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868300-61aa9b60-8384-48cf-9e54-6aa8497c73c7.png" width="20%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868300-61aa9b60-8384-48cf-9e54-6aa8497c73c7.png" width="30%" />
 
 
 # PacketProxyでSSL上のgRPC通信をMITMする
@@ -144,7 +144,7 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 
 - 最終的なPacketProxyの設定は、下記の通りです。
 
-<img src="https://user-images.githubusercontent.com/1781263/189874732-6ada6293-ad54-464a-8eeb-e301b391cc96.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189874732-6ada6293-ad54-464a-8eeb-e301b391cc96.png" width="70%" />
 
 
 #### 3. 動作確認する
@@ -158,7 +158,7 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 2. HelloworldクライアントでgRPCメッセージを送信します。
 3. しかし、gRPCメッセージを送信してみると、MITMできず、次のようにSSLのエラーが表示されてしまいます。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868413-51089f8c-4d7f-4b3d-89ad-829aac93c337.png" width="20%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868413-51089f8c-4d7f-4b3d-89ad-829aac93c337.png" width="30%" />
 
 - これは、PacketProxyから送られてくるサーバ証明書がHelloworldクライアントに信頼されていないのが原因です。
 
@@ -183,8 +183,8 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 
 - TLSエラー対策をした後、再度gRPCメッセージを送ると、無事にMITMできるようになりました。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868434-696cf750-b15a-4b78-b009-205c6fd3b9a7.png" width="20%" />
-<img src="https://user-images.githubusercontent.com/1781263/189868455-c04b5903-3574-4b39-8070-685e75b85095.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868434-696cf750-b15a-4b78-b009-205c6fd3b9a7.png" width="30%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868455-c04b5903-3574-4b39-8070-685e75b85095.png" width="70%" />
 
 #### 6. 【応用】 SSL_TRANSPARENT_PROXY を使ってみる
 
@@ -194,4 +194,4 @@ Android端末のDNS設定で、DNSサーバとしてMacのアドレスを指定�
 - `SSL_TRANSPARENT_PROXY`を使うことで、転送先サーバを指定しなくても、SSLハンドシェイク時に交換されれるClientHelloメッセージ中のSNIフィールドに含まれているホスト名を参照して、自動的にPacketProxyが転送先を識別してくれるようになります。
 - 複数のサーバへの通信がPacketProxyの同じListenポートに到着するような場合は、`SSL_TRANSPARENT_PROXY`が便利です。
 
-<img src="https://user-images.githubusercontent.com/1781263/189868469-4de13104-9454-4ccc-9d57-3e1f4f691492.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/1781263/189868469-4de13104-9454-4ccc-9d57-3e1f4f691492.png" width="70%" />
